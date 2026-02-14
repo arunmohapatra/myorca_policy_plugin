@@ -1,0 +1,7 @@
+Manifest-Version: 1.0
+Plugin-Id: MyOrca.PolicyEngine
+Plugin-Class: com.yourcompany.orca.policy.PolicyPlugin
+Plugin-Version: 1.0.0
+Plugin-Provider: YourCompany
+Plugin-Description: Policy enforcement plugin for Orca using Open Policy Agent
+Plugin-License: Apache-2.0

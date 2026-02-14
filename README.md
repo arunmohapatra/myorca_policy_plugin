@@ -10,6 +10,7 @@ A Spinnaker Orca plugin that integrates with Open Policy Agent (OPA) to enforce 
 
 This plugin provides comprehensive policy enforcement for Spinnaker Orca by integrating with Open Policy Agent (OPA). It enforces policies at two critical points:
 
+
 1. **Pre-Execution Validation** (`ExecutionPreprocessor`) - Validates pipeline configuration before execution starts
 2. **Runtime Task Enforcement** (`TaskExecutionInterceptor`) - Enforces policies before and after each task execution
 
